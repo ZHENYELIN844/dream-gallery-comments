@@ -1,4 +1,4 @@
-/* 由「馆主编辑台」生成 · 2026/12/3 22:40:06 */
+/* 由「馆主编辑台」生成 · 2026/12/3 23:03:21 */
 window.CONTENT = {
   "site": {
     "title": "针叶林的幻想国",
@@ -30,7 +30,7 @@ window.CONTENT = {
           "process": [
             {
               "label": "01 · 草图",
-              "img": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=rough%20pencil%20sketch%20of%20a%201990s%20living%20room%20with%20a%20glowing%20CRT%20television%20and%20a%20sleeping%20child%20on%20the%20sofa%2C%20loose%20graphite%20lines%20on%20paper%2C%20drafting%20pencil%2C%20storyboard&image_size=landscape_4_3"
+              "img": "images/img-mx7opmep-dxy8.jpg"
             },
             {
               "label": "02 · 原坯",
@@ -62,7 +62,7 @@ window.CONTENT = {
           "process": [
             {
               "label": "01 · 草图",
-              "img": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=rough%20pencil%20sketch%20of%20a%20small%20television%20playing%20a%20cartoon%20in%20a%20dim%20bedroom%20at%20night%2C%20loose%20graphite%20lines%20on%20paper%2C%20drafting%20pencil%2C%20storyboard&image_size=landscape_4_3"
+              "img": "images/img-mx7opmex-uyjd.jpg"
             },
             {
               "label": "02 · 原坯",
@@ -95,7 +95,7 @@ window.CONTENT = {
           "process": [
             {
               "label": "01 · 草图",
-              "img": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=rough%20pencil%20sketch%20of%20a%20child%20bedroom%20at%20night%20with%20a%20night%20light%20and%20hand%20shadow%20rabbits%20on%20the%20wall%2C%20loose%20graphite%20lines%20on%20paper%2C%20drafting%20pencil%2C%20storyboard&image_size=landscape_4_3"
+              "img": "images/img-mx7opmf3-5nvy.jpg"
             },
             {
               "label": "02 · 原坯",
@@ -121,7 +121,7 @@ window.CONTENT = {
           "process": [
             {
               "label": "01 · 草图",
-              "img": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=rough%20pencil%20sketch%20of%20an%20old%20wooden%20wardrobe%20in%20a%20dim%20bedroom%20with%20light%20leaking%20from%20the%20door%20gap%2C%20loose%20graphite%20lines%20on%20paper%2C%20drafting%20pencil%2C%20storyboard&image_size=landscape_4_3"
+              "img": "images/img-mx7opmfc-hnal.jpg"
             },
             {
               "label": "02 · 原坯",
@@ -147,7 +147,7 @@ window.CONTENT = {
           "process": [
             {
               "label": "01 · 草图",
-              "img": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=rough%20pencil%20sketch%20of%20glass%20marbles%20on%20a%20blanket%20under%20a%20warm%20table%20lamp%20at%20night%2C%20loose%20graphite%20lines%20on%20paper%2C%20drafting%20pencil%2C%20storyboard&image_size=landscape_4_3"
+              "img": "images/img-mx7opmfk-tkwh.jpg"
             },
             {
               "label": "02 · 原坯",
@@ -173,7 +173,7 @@ window.CONTENT = {
           "process": [
             {
               "label": "01 · 草图",
-              "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22750%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23ffe3f2%22/%3E%3Cstop offset=%221%22 stop-color=%22%23dcd6ff%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%22600%22 height=%22750%22 fill=%22url(%23g)%22/%3E%3C/svg%3E"
+              "img": "images/img-mx7opmfq-hb68.jpg"
             },
             {
               "label": "02 · 原坯",
@@ -229,7 +229,7 @@ window.CONTENT = {
           "process": [
             {
               "label": "01 · 草图",
-              "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22750%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23ffe3f2%22/%3E%3Cstop offset=%221%22 stop-color=%22%23dcd6ff%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%22600%22 height=%22750%22 fill=%22url(%23g)%22/%3E%3C/svg%3E"
+              "img": "images/img-mx7opmfx-h9au.jpg"
             },
             {
               "label": "02 · 原坯",
@@ -262,7 +262,7 @@ window.CONTENT = {
           "process": [
             {
               "label": "01 · 草图",
-              "img": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=rough%20pencil%20sketch%20of%20an%20abandoned%20swing%20set%20in%20an%20overgrown%20empty%20playground%20at%20dusk%2C%20loose%20graphite%20lines%20on%20paper%2C%20drafting%20pencil%2C%20storyboard&image_size=landscape_4_3"
+              "img": "images/img-mx7opmg4-wnki.jpg"
             },
             {
               "label": "02 · 原坯",
@@ -288,7 +288,7 @@ window.CONTENT = {
           "process": [
             {
               "label": "01 · 草图",
-              "img": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=rough%20pencil%20sketch%20of%20a%20faded%20carousel%20in%20an%20abandoned%20amusement%20park%20with%20peeling%20paint%20and%20fog%2C%20loose%20graphite%20lines%20on%20paper%2C%20drafting%20pencil%2C%20storyboard&image_size=landscape_4_3"
+              "img": "images/img-mx7opmgb-e4s2.jpg"
             },
             {
               "label": "02 · 原坯",
@@ -314,7 +314,7 @@ window.CONTENT = {
           "process": [
             {
               "label": "01 · 草图",
-              "img": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=rough%20pencil%20sketch%20of%20an%20old%20metal%20slide%20covered%20with%20grass%20in%20an%20abandoned%20playground%2C%20loose%20graphite%20lines%20on%20paper%2C%20drafting%20pencil%2C%20storyboard&image_size=landscape_4_3"
+              "img": "images/img-mx7opmgi-3a57.jpg"
             },
             {
               "label": "02 · 原坯",
@@ -349,7 +349,7 @@ window.CONTENT = {
           "process": [
             {
               "label": "01 · 草图",
-              "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22750%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23ffe3f2%22/%3E%3Cstop offset=%221%22 stop-color=%22%23dcd6ff%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%22600%22 height=%22750%22 fill=%22url(%23g)%22/%3E%3C/svg%3E"
+              "img": "images/img-mx7opmgq-nu6s.jpg"
             },
             {
               "label": "02 · 原坯",
@@ -377,7 +377,7 @@ window.CONTENT = {
           "process": [
             {
               "label": "01 · 草图",
-              "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22750%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23ffe3f2%22/%3E%3Cstop offset=%221%22 stop-color=%22%23dcd6ff%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%22600%22 height=%22750%22 fill=%22url(%23g)%22/%3E%3C/svg%3E"
+              "img": "images/img-mx7opmgz-xrx9.jpg"
             },
             {
               "label": "02 · 原坯",
@@ -412,7 +412,7 @@ window.CONTENT = {
           "process": [
             {
               "label": "01 · 草图",
-              "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22750%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23ffe3f2%22/%3E%3Cstop offset=%221%22 stop-color=%22%23dcd6ff%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%22600%22 height=%22750%22 fill=%22url(%23g)%22/%3E%3C/svg%3E"
+              "img": "images/img-mx7opmh5-e6ek.jpg"
             },
             {
               "label": "02 · 原坯",
@@ -440,7 +440,7 @@ window.CONTENT = {
           "process": [
             {
               "label": "01 · 草图",
-              "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22750%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23ffe3f2%22/%3E%3Cstop offset=%221%22 stop-color=%22%23dcd6ff%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%22600%22 height=%22750%22 fill=%22url(%23g)%22/%3E%3C/svg%3E"
+              "img": "images/img-mx7opmhf-mlo9.jpg"
             },
             {
               "label": "02 · 原坯",
