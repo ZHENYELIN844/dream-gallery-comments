@@ -1,4 +1,4 @@
-/* 由「馆主编辑台」生成 · 2026/12/2 22:40:50 */
+/* 由「馆主编辑台」生成 · 2026/12/3 22:40:06 */
 window.CONTENT = {
   "site": {
     "title": "针叶林的幻想国",
@@ -220,7 +220,7 @@ window.CONTENT = {
         },
         {
           "id": "wmx38c8zs",
-          "title": "圣诞树",
+          "title": "吹吹",
           "year": "2026.11.29",
           "cover": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22750%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23ffe3f2%22/%3E%3Cstop offset=%221%22 stop-color=%22%23dcd6ff%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%22600%22 height=%22750%22 fill=%22url(%23g)%22/%3E%3C/svg%3E",
           "story": [
@@ -368,7 +368,7 @@ window.CONTENT = {
         },
         {
           "id": "wmx38eyds",
-          "title": "扬帆起航",
+          "title": "帆起",
           "year": "2026.11.30",
           "cover": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22750%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23ffe3f2%22/%3E%3Cstop offset=%221%22 stop-color=%22%23dcd6ff%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%22600%22 height=%22750%22 fill=%22url(%23g)%22/%3E%3C/svg%3E",
           "story": [
